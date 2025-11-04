@@ -4,15 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="bc23a1f7-d873-45ec-b91e-c5c04ef9a6ae" name="Changes" comment="">
+    <list default="true" id="bc23a1f7-d873-45ec-b91e-c5c04ef9a6ae" name="Changes" comment="Commit new repo do Django_Girls_Demo_2">
       <change afterPath="$PROJECT_DIR$/../.idea/PycharmProjects.iml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../CNA_Python_2_Course/Module_1 Files/fibo.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/Django_Girls_Demo_2.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../McKinstry_Demos/.idea/McKinstry_Demos.iml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../McKinstry_Demos/Python_Django_Videos/django_getting_started/.idea/django_getting_started.iml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../McKinstry_Demos/codewars/find_vowel.py" afterDir="false" />
@@ -52,6 +46,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "CareerAcademyAnthis"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/CareerAcademyAnthis/Chapter_7_Challenge",
+    "accountId": "7e00043a-b0df-42a8-9fc2-e17430360e60"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 5
 }]]></component>
@@ -72,7 +78,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -117,11 +123,24 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1762284536187</updated>
-      <workItem from="1762284537657" duration="3744000" />
+      <workItem from="1762284537657" duration="3972000" />
     </task>
+    <task id="LOCAL-00001" summary="Commit new repo do Django_Girls_Demo_2">
+      <option name="closed" value="true" />
+      <created>1762289647817</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1762289647817</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Commit new repo do Django_Girls_Demo_2" />
+    <option name="LAST_COMMIT_MESSAGE" value="Commit new repo do Django_Girls_Demo_2" />
   </component>
 </project>
